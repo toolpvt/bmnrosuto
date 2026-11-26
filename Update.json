@@ -4,22 +4,17 @@
   "Update": [
     {
       "Name": "TOOLPVT.exe",
-      "Link": "https://raw.githubusercontent.com/toolpvt/upnrosuto/main/TOOLPVT.exe",
+      "Link": "https://raw.githubusercontent.com/toolpvt/bmnrosuno/main/TOOLPVT.exe",
       "Path": "\\"
     },
     {
-      "Name": "TOOL_UPSM.exe",
-      "Link": "https://raw.githubusercontent.com/toolpvt/upnrosuto/main/TOOL_UPSM.exe",
+      "Name": "TOOL_AUTO_BO_MONG.exe",
+      "Link": "https://raw.githubusercontent.com/toolpvt/bmnrosuno/main/TOOL_AUTO_BO_MONG.exe",
       "Path": "\\"
     },
     {
       "Name": "iditem.txt",
-      "Link": "https://raw.githubusercontent.com/toolpvt/upnrosuto/main/iditem.txt",
-      "Path": "\\"
-    },
-    {
-      "Name": "mapid.txt",
-      "Link": "https://raw.githubusercontent.com/toolpvt/upnrosuto/main/mapid.txt",
+      "Link": "https://raw.githubusercontent.com/toolpvt/bmnrosuno/main/iditem.txt",
       "Path": "\\"
     }
   ]
